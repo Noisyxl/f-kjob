@@ -1,5 +1,9 @@
 const HANDLE = 'noisyb0y1';
-const POST = ''; // link to your X post, for example https://x.com/noisyb0y1/status/123
+// posts that open the site. Add a new link on its own line. Every post by HANDLE passes too
+const POSTS = [
+  'https://x.com/0xEronn/status/2136219076443635811',
+  'https://x.com/amin_postik/status/2136205903590510847',
+];
 
 // id: [name, plan, monthly price in USD, free swap, link, what you lose, do this first, keep paying if]
 const BILLS = {

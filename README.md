@@ -21,14 +21,17 @@ Turn the dial, find your job and see what AI can take off your hands. Works with
 
 ## Change it
 
-Everything you may want to edit is in `data.js`. The first two lines are:
+Everything you may want to edit is in `data.js`. The first lines are:
 
 ```js
 const HANDLE = 'noisyb0y1';
-const POST = ''; // link to your X post
+const POSTS = [ // posts that open the site
+  'https://x.com/0xEronn/status/2136219076443635811',
+  'https://x.com/amin_postik/status/2136205903590510847',
+];
 ```
 
-With an empty `POST` the site takes a link to any post by `HANDLE`. With a link there, it takes only that post.
+The site takes the link of any post in `POSTS` and of any post by `HANDLE`. Everyone is asked to follow `HANDLE`.
 
 ## Run it
 
