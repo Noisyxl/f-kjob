@@ -1,8 +1,10 @@
-# Skiptask
+<img src="icon.svg" width="72" alt="">
 
-Skip your boring tasks. AI does them for you.
+# F\*ck job
 
-![Skiptask: a big dial with jobs on it](preview.jpg)
+Fuck your 9 to 5 job. AI helps with the boring part, free for every student and worker.
+
+![F*ck job: a big dial with jobs on it](preview.jpg)
 
 Turn the dial, find your job and see what AI can take off your hands. Works with Claude, ChatGPT and Gemini.
 
@@ -33,8 +35,8 @@ With an empty `POST` the site takes a link to any post by `HANDLE`. With a link 
 There is nothing to install or build.
 
 ```bash
-git clone https://github.com/Noisyxl/skiptask.git
-cd skiptask
+git clone https://github.com/Noisyxl/skiptask.git fck-job
+cd fck-job
 python3 -m http.server 8000
 ```
 
